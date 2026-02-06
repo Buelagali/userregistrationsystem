@@ -16,7 +16,7 @@ A resume-style web-based user registration system built using HTML, CSS, and Jav
 - JavaScript
 
 ## Live Demo
-👉 https://username.github.io/userregistrationsystem/
+👉 https://Buelagali.github.io/userregistrationsystem/
 
 ## How to Run
 1. Download or clone the repository
@@ -25,4 +25,5 @@ A resume-style web-based user registration system built using HTML, CSS, and Jav
 
 ## Author
 Gali Buela Jhansi
+
 
